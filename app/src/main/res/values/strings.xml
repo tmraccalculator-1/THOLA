@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Thulla Master</string>
+    <string name="tagline">The Royal Game of Bhabhi</string>
+    <string name="play_offline">Play Solo</string>
+    <string name="play_offline_sub">Challenge 2–5 Smart Bots</string>
+    <string name="local_wifi">Local Wi-Fi</string>
+    <string name="online_rooms">Online Rooms</string>
+    <string name="how_to_play">How to Play</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="thulla_shout">THULLA!</string>
+    <string name="first_trick_safe">1st Trick Safe — No Pickup!</string>
+    <string name="ace_of_spades_start">Must lead Ace of Spades (A♠)</string>
+    <string name="take_hand_rule">Take Left Player\'s Hand</string>
+    <string name="daily_reward">Daily Reward</string>
+    <string name="claim_coins">Claim +%1$d Coins</string>
+    <string name="safe_badge">SAFE</string>
+    <string name="bhabhi_badge">BHABHI</string>
+    <string name="draw_from_discard">Drew from discard to lead!</string>
+</resources>

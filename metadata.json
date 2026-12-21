@@ -1,0 +1,6 @@
+{
+  "name": "Thulla Master",
+  "description": "Pakistani Thulla (Bhabhi) landscape card game for 3-6 players with offline bots, house rules, local stats, and interactive English/Roman Urdu tutorial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
